@@ -1,0 +1,22 @@
+.card-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.card-controls input,
+.card-controls select {
+  padding: 0.6em 1em;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  background-color: white;
+  color: inherit;
+  font: inherit;
+}
+
+.card-controls input {
+  flex: 0 1 20rem;
+  min-width: 0;
+}

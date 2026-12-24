@@ -1,0 +1,12 @@
+.price-change {
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.price-change.up {
+  color: #1a7f37;
+}
+
+.price-change.down {
+  color: #c62828;
+}

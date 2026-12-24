@@ -1,0 +1,16 @@
+.card-img {
+  width: 100%;
+  max-width: 200px;
+  aspect-ratio: 5 / 7;
+  object-fit: contain;
+}
+
+.card-img-missing {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background-color: #e5e5e5;
+  color: #555;
+  font-size: 0.85rem;
+}
