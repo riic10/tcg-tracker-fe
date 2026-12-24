@@ -7,6 +7,7 @@ import GamesPage from './pages/GamesPage';
 import Home from './pages/Home';
 import NotFound from './pages/NotFound';
 import SetsPage from './pages/SetsPage';
+import WatchlistPage from './pages/WatchlistPage';
 
 function App() {
   return (
@@ -36,6 +37,7 @@ function App() {
           path="cards/:productId"
           element={<IdRoute param="productId" render={(id) => <CardPage productId={id} />} />}
         />
+        <Route path="watchlist" element={<WatchlistPage />} />
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>

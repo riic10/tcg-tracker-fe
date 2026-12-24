@@ -1,0 +1,23 @@
+.star-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  padding: 0.4rem 1rem;
+  border: 1px solid #aaa;
+  border-radius: 15px;
+  background-color: white;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.star-button:hover {
+  background-color: #eee;
+}
+
+.star-button span {
+  color: #b7791f;
+  font-size: 1.25rem;
+  line-height: 1;
+}

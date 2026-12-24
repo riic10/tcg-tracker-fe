@@ -7,6 +7,7 @@ import ErrorMessage from '../components/ErrorMessage';
 import Loading from '../components/Loading';
 import PriceChange from '../components/PriceChange';
 import PriceHistory from '../components/PriceHistory';
+import StarButton from '../components/StarButton';
 import { daysSince, formatDate } from '../lib/dates';
 import { defaultVersion, formatPrice, versionsOf } from '../lib/prices';
 import { useUrlParams } from '../lib/useUrlParams';
@@ -43,6 +44,7 @@ function CardPage({ productId }: { productId: number }) {
           <h1>{card.name}</h1>
           <CardImage url={card.imageUrl?.replace('_200w.', '_400w.')} />
           <p>{[card.number, card.rarity].filter(Boolean).join(' · ')}</p>
+          <StarButton productId={productId} />
           {card.productUrl && (
             <a href={card.productUrl} target="_blank" rel="noreferrer">
               View on TCGplayer

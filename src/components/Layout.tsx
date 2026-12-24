@@ -11,6 +11,9 @@ function Layout() {
         <Link to="/" className="layout-logo">
           TCG Tracker
         </Link>
+        <Link to="/watchlist" className="layout-link">
+          Watchlist
+        </Link>
       </header>
       <main className="layout-main">
         <Outlet />
