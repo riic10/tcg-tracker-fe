@@ -1,0 +1,12 @@
+node_modules
+dist
+*.log
+
+# Local settings, such as API_ORIGIN
+.env
+*.local
+
+.DS_Store
+.idea
+.vscode/*
+!.vscode/extensions.json
