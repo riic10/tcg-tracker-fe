@@ -1,0 +1,11 @@
+.loading {
+  margin: auto;
+  color: #555;
+  animation: loading-appear 0s 0.2s both;
+}
+
+@keyframes loading-appear {
+  from {
+    opacity: 0;
+  }
+}

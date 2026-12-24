@@ -1,0 +1,10 @@
+.back-link {
+  align-self: flex-start;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
