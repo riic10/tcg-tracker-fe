@@ -1,6 +1,7 @@
 import { Route, Routes } from 'react-router';
 import IdRoute from './components/IdRoute';
 import Layout from './components/Layout';
+import CardPage from './pages/CardPage';
 import CardsPage from './pages/CardsPage';
 import GamesPage from './pages/GamesPage';
 import Home from './pages/Home';
@@ -30,6 +31,10 @@ function App() {
               )}
             />
           }
+        />
+        <Route
+          path="cards/:productId"
+          element={<IdRoute param="productId" render={(id) => <CardPage productId={id} />} />}
         />
         <Route path="*" element={<NotFound />} />
       </Route>

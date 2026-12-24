@@ -1,0 +1,15 @@
+.price-history {
+  display: flex;
+  flex-direction: column;
+  min-height: 300px;
+  transition: opacity 0.2s;
+}
+
+.price-history[aria-busy='true'] {
+  opacity: 0.5;
+}
+
+.history-empty {
+  margin: auto;
+  color: #555;
+}
