@@ -1,0 +1,8 @@
+.games-container {
+  margin: auto;
+  max-width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem 5rem;
+}

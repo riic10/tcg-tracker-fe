@@ -1,0 +1,23 @@
+.set-tile {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  border-radius: 15px;
+  background-color: #1a1a1a;
+  color: white;
+  text-decoration: none;
+}
+
+.set-tile:hover {
+  background-color: darkgrey;
+  color: #1a1a1a;
+}
+
+.set-name {
+  font-weight: 500;
+}
+
+.set-date {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}

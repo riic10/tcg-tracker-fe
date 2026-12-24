@@ -1,0 +1,22 @@
+.game-tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 400px;
+  max-width: 100%;
+  height: 195px;
+  font-size: 3rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+}
+
+.game-tile:hover {
+  transform: scale(1.05);
+}
+
+.game-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
