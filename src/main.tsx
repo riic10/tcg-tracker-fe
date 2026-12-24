@@ -6,6 +6,11 @@ import { createQueryClient } from './api/queryClient';
 import App from './App';
 import './index.css';
 
+if (import.meta.env.MODE === 'mock') {
+  const { worker } = await import('./mocks/browser');
+  await worker.start({ onUnhandledFrame: 'bypass' });
+}
+
 const queryClient = createQueryClient();
 
 const root = document.getElementById('root');

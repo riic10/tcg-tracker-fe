@@ -1,0 +1,2313 @@
+{
+  "games": [
+    {
+      "name": "Pokemon",
+      "categoryId": 3
+    },
+    {
+      "name": "Riftbound",
+      "categoryId": 89
+    }
+  ],
+  "sets": [
+    {
+      "releaseDate": "2025-01-17",
+      "categoryId": 3,
+      "groupId": 23821,
+      "abbreviation": "PRE",
+      "name": "SV: Prismatic Evolutions"
+    },
+    {
+      "releaseDate": "2026-03-27",
+      "categoryId": 3,
+      "groupId": 24587,
+      "abbreviation": "POR",
+      "name": "ME03: Perfect Order"
+    },
+    {
+      "releaseDate": "2026-05-22",
+      "categoryId": 3,
+      "groupId": 24655,
+      "abbreviation": "CRI",
+      "name": "ME04: Chaos Rising"
+    },
+    {
+      "releaseDate": "2026-07-17",
+      "categoryId": 3,
+      "groupId": 24688,
+      "abbreviation": "PBL",
+      "name": "ME05: Pitch Black"
+    },
+    {
+      "releaseDate": "2026-09-16",
+      "categoryId": 3,
+      "groupId": 24722,
+      "abbreviation": "30C",
+      "name": "ME: 30th Celebration"
+    },
+    {
+      "releaseDate": "2026-11-06",
+      "categoryId": 3,
+      "groupId": 24831,
+      "abbreviation": "DLR",
+      "name": "ME06: Delta Reign"
+    },
+    {
+      "releaseDate": "2025-10-31",
+      "categoryId": 89,
+      "groupId": 24344,
+      "abbreviation": "OGN",
+      "name": "Origins"
+    },
+    {
+      "releaseDate": "2026-02-13",
+      "categoryId": 89,
+      "groupId": 24519,
+      "abbreviation": "SFD",
+      "name": "Spiritforged"
+    },
+    {
+      "releaseDate": "2026-05-08",
+      "categoryId": 89,
+      "groupId": 24560,
+      "abbreviation": "UNL",
+      "name": "Unleashed"
+    },
+    {
+      "releaseDate": "2026-07-31",
+      "categoryId": 89,
+      "groupId": 24698,
+      "abbreviation": "VEN",
+      "name": "Vendetta"
+    },
+    {
+      "releaseDate": "2026-10-23",
+      "categoryId": 89,
+      "groupId": 24819,
+      "abbreviation": "RAD",
+      "name": "Radiance"
+    }
+  ],
+  "cards": [
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610356/pokemon-sv-prismatic-evolutions-exeggcute",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610356_200w.jpg",
+      "number": "001/131",
+      "categoryId": 3,
+      "rarity": "Common",
+      "groupId": 23821,
+      "prices": {
+        "Normal": {
+          "low": 0.01,
+          "market": 0.1
+        },
+        "Reverse Holofoil": {
+          "low": 0.01,
+          "market": 0.13
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Exeggcute",
+      "productId": 610356
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610372/pokemon-sv-prismatic-evolutions-hearthflame-mask-ogerpon-ex-017-131",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610372_200w.jpg",
+      "number": "017/131",
+      "categoryId": 3,
+      "rarity": "Double Rare",
+      "prices": {
+        "Holofoil": {
+          "low": 0.24,
+          "market": 0.56
+        }
+      },
+      "groupId": 23821,
+      "priceDate": "2026-12-23",
+      "name": "Hearthflame Mask Ogerpon ex - 017/131",
+      "productId": 610372
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610391/pokemon-sv-prismatic-evolutions-dusclops",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610391_200w.jpg",
+      "number": "036/131",
+      "categoryId": 3,
+      "rarity": "Common",
+      "prices": {
+        "Normal": {
+          "low": 0.01,
+          "market": 0.23
+        },
+        "Reverse Holofoil": {
+          "low": 0.03,
+          "market": 0.22
+        }
+      },
+      "groupId": 23821,
+      "priceDate": "2026-12-23",
+      "name": "Dusclops",
+      "productId": 610391
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610392/pokemon-sv-prismatic-evolutions-dusknoir",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610392_200w.jpg",
+      "number": "037/131",
+      "categoryId": 3,
+      "groupId": 23821,
+      "rarity": "Rare",
+      "prices": {
+        "Holofoil": {
+          "low": 0.05,
+          "market": 0.23
+        },
+        "Reverse Holofoil": {
+          "low": 0.07,
+          "market": 0.27
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Dusknoir",
+      "productId": 610392
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610405/pokemon-sv-prismatic-evolutions-riolu",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610405_200w.jpg",
+      "number": "050/131",
+      "categoryId": 3,
+      "rarity": "Common",
+      "prices": {
+        "Normal": {
+          "low": 0.01,
+          "market": 0.13
+        },
+        "Reverse Holofoil": {
+          "low": 0.01,
+          "market": 0.2
+        }
+      },
+      "groupId": 23821,
+      "priceDate": "2026-12-23",
+      "name": "Riolu",
+      "productId": 610405
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610417/pokemon-sv-prismatic-evolutions-houndour",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610417_200w.jpg",
+      "number": "062/131",
+      "categoryId": 3,
+      "prices": {
+        "Normal": {
+          "low": 0.01,
+          "market": 0.07
+        },
+        "Reverse Holofoil": {
+          "low": 0.01,
+          "market": 0.11
+        }
+      },
+      "rarity": "Common",
+      "groupId": 23821,
+      "priceDate": "2026-12-23",
+      "name": "Houndour",
+      "productId": 610417
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610422/pokemon-sv-prismatic-evolutions-bronzong",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610422_200w.jpg",
+      "number": "067/131",
+      "categoryId": 3,
+      "prices": {
+        "Normal": {
+          "low": 0.01,
+          "market": 0.07
+        },
+        "Reverse Holofoil": {
+          "low": 0.03,
+          "market": 0.15
+        }
+      },
+      "groupId": 23821,
+      "rarity": "Uncommon",
+      "priceDate": "2026-12-23",
+      "name": "Bronzong",
+      "productId": 610422
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610455/pokemon-sv-prismatic-evolutions-briar",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610455_200w.jpg",
+      "number": "100/131",
+      "categoryId": 3,
+      "groupId": 23821,
+      "rarity": "Uncommon",
+      "prices": {
+        "Normal": {
+          "low": 0.01,
+          "market": 0.15
+        },
+        "Reverse Holofoil": {
+          "low": 0.02,
+          "market": 0.18
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Briar",
+      "productId": 610455
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610498/pokemon-sv-prismatic-evolutions-tyme",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610498_200w.jpg",
+      "number": "143/131",
+      "categoryId": 3,
+      "groupId": 23821,
+      "rarity": "Ultra Rare",
+      "prices": {
+        "Holofoil": {
+          "low": 0.21,
+          "market": 0.44
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Tyme",
+      "productId": 610498
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610499/pokemon-sv-prismatic-evolutions-leafeon-ex-144-131",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610499_200w.jpg",
+      "number": "144/131",
+      "categoryId": 3,
+      "prices": {
+        "Holofoil": {
+          "low": 206.03,
+          "market": 225.76
+        }
+      },
+      "groupId": 23821,
+      "rarity": "Special Illustration Rare",
+      "priceDate": "2026-12-23",
+      "name": "Leafeon ex - 144/131",
+      "productId": 610499
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610505/pokemon-sv-prismatic-evolutions-glaceon-ex-150-131",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610505_200w.jpg",
+      "number": "150/131",
+      "categoryId": 3,
+      "prices": {
+        "Holofoil": {
+          "low": 167.42,
+          "market": 193.35
+        }
+      },
+      "rarity": "Special Illustration Rare",
+      "groupId": 23821,
+      "priceDate": "2026-12-23",
+      "name": "Glaceon ex - 150/131",
+      "productId": 610505
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610511/pokemon-sv-prismatic-evolutions-sylveon-ex-156-131",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610511_200w.jpg",
+      "number": "156/131",
+      "categoryId": 3,
+      "groupId": 23821,
+      "rarity": "Special Illustration Rare",
+      "prices": {
+        "Holofoil": {
+          "low": 310,
+          "market": 343.24
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Sylveon ex - 156/131",
+      "productId": 610511
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610516/pokemon-sv-prismatic-evolutions-umbreon-ex-161-131",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610516_200w.jpg",
+      "number": "161/131",
+      "categoryId": 3,
+      "rarity": "Special Illustration Rare",
+      "groupId": 23821,
+      "prices": {
+        "Holofoil": {
+          "low": 900,
+          "market": 1011.54
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Umbreon ex - 161/131",
+      "productId": 610516
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610519/pokemon-sv-prismatic-evolutions-gholdengo-ex",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610519_200w.jpg",
+      "number": "164/131",
+      "categoryId": 3,
+      "prices": {
+        "Holofoil": {
+          "low": 29.85,
+          "market": 34.66
+        }
+      },
+      "rarity": "Special Illustration Rare",
+      "groupId": 23821,
+      "priceDate": "2026-12-23",
+      "name": "Gholdengo ex",
+      "productId": 610519
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610546/pokemon-sv-prismatic-evolutions-litleo-poke-ball-pattern",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610546_200w.jpg",
+      "number": "015/131",
+      "categoryId": 3,
+      "rarity": "Common",
+      "groupId": 23821,
+      "prices": {
+        "Holofoil": {
+          "low": 0.05,
+          "market": 0.29
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Litleo (Poke Ball Pattern)",
+      "productId": 610546
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610565/pokemon-sv-prismatic-evolutions-flutter-mane-poke-ball-pattern",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610565_200w.jpg",
+      "number": "043/131",
+      "categoryId": 3,
+      "prices": {
+        "Holofoil": {
+          "low": 0.1,
+          "market": 0.35
+        }
+      },
+      "rarity": "Rare",
+      "groupId": 23821,
+      "priceDate": "2026-12-23",
+      "name": "Flutter Mane (Poke Ball Pattern)",
+      "productId": 610565
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610605/pokemon-sv-prismatic-evolutions-area-zero-underdepths-poke-ball-pattern",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610605_200w.jpg",
+      "number": "094/131",
+      "categoryId": 3,
+      "prices": {
+        "Holofoil": {
+          "low": 0.09,
+          "market": 0.26
+        }
+      },
+      "rarity": "Uncommon",
+      "groupId": 23821,
+      "priceDate": "2026-12-23",
+      "name": "Area Zero Underdepths (Poke Ball Pattern)",
+      "productId": 610605
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610618/pokemon-sv-prismatic-evolutions-explorers-guidance-poke-ball-pattern",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610618_200w.jpg",
+      "number": "107/131",
+      "categoryId": 3,
+      "prices": {
+        "Holofoil": {
+          "low": 0.05,
+          "market": 0.32
+        }
+      },
+      "groupId": 23821,
+      "rarity": "Uncommon",
+      "priceDate": "2026-12-23",
+      "name": "Explorer's Guidance (Poke Ball Pattern)",
+      "productId": 610618
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610674/pokemon-sv-prismatic-evolutions-hippopotas-master-ball-pattern",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610674_200w.jpg",
+      "number": "052/131",
+      "categoryId": 3,
+      "groupId": 23821,
+      "prices": {
+        "Holofoil": {
+          "low": 0.68,
+          "market": 0.97
+        }
+      },
+      "rarity": "Common",
+      "priceDate": "2026-12-23",
+      "name": "Hippopotas (Master Ball Pattern)",
+      "productId": 610674
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610685/pokemon-sv-prismatic-evolutions-bronzong-master-ball-pattern",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610685_200w.jpg",
+      "number": "067/131",
+      "categoryId": 3,
+      "groupId": 23821,
+      "rarity": "Uncommon",
+      "prices": {
+        "Holofoil": {
+          "low": 3.99,
+          "market": 4.49
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Bronzong (Master Ball Pattern)",
+      "productId": 610685
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610690/pokemon-sv-prismatic-evolutions-drakloak-master-ball-pattern",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610690_200w.jpg",
+      "number": "072/131",
+      "categoryId": 3,
+      "groupId": 23821,
+      "prices": {
+        "Holofoil": {
+          "low": 0.95,
+          "market": 2.05
+        }
+      },
+      "rarity": "Common",
+      "priceDate": "2026-12-23",
+      "name": "Drakloak (Master Ball Pattern)",
+      "productId": 610690
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610692/pokemon-sv-prismatic-evolutions-hoothoot-master-ball-pattern",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610692_200w.jpg",
+      "number": "077/131",
+      "categoryId": 3,
+      "rarity": "Common",
+      "groupId": 23821,
+      "prices": {
+        "Holofoil": {
+          "low": 0.75,
+          "market": 1.21
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Hoothoot (Master Ball Pattern)",
+      "productId": 610692
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610693/pokemon-sv-prismatic-evolutions-noctowl-master-ball-pattern",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610693_200w.jpg",
+      "number": "078/131",
+      "categoryId": 3,
+      "groupId": 23821,
+      "prices": {
+        "Holofoil": {
+          "low": 7,
+          "market": 7.71
+        }
+      },
+      "rarity": "Rare",
+      "priceDate": "2026-12-23",
+      "name": "Noctowl (Master Ball Pattern)",
+      "productId": 610693
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/610695/pokemon-sv-prismatic-evolutions-dudunsparce-master-ball-pattern",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610695_200w.jpg",
+      "number": "080/131",
+      "categoryId": 3,
+      "prices": {
+        "Holofoil": {
+          "low": 14.34,
+          "market": 15.06
+        }
+      },
+      "groupId": 23821,
+      "rarity": "Rare",
+      "priceDate": "2026-12-23",
+      "name": "Dudunsparce (Master Ball Pattern)",
+      "productId": 610695
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/684338/pokemon-me03-perfect-order-mega-zygarde-ex-120-088",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/684338_200w.jpg",
+      "number": "120/088",
+      "categoryId": 3,
+      "prices": {
+        "Holofoil": {
+          "low": 36.99,
+          "market": 37.53
+        }
+      },
+      "groupId": 24587,
+      "rarity": "Special Illustration Rare",
+      "priceDate": "2026-12-23",
+      "name": "Mega Zygarde ex - 120/088",
+      "productId": 684338
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/684339/pokemon-me03-perfect-order-mega-zygarde-ex-124-088",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/684339_200w.jpg",
+      "number": "124/088",
+      "categoryId": 3,
+      "rarity": "Mega Hyper Rare",
+      "prices": {
+        "Holofoil": {
+          "low": 78.01,
+          "market": 82.53
+        }
+      },
+      "groupId": 24587,
+      "priceDate": "2026-12-23",
+      "name": "Mega Zygarde ex - 124/088",
+      "productId": 684339
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/684342/pokemon-me03-perfect-order-meowth-ex-121-088",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/684342_200w.jpg",
+      "number": "121/088",
+      "categoryId": 3,
+      "groupId": 24587,
+      "rarity": "Special Illustration Rare",
+      "prices": {
+        "Holofoil": {
+          "low": 77,
+          "market": 77.46
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Meowth ex - 121/088",
+      "productId": 684342
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/684385/pokemon-me03-perfect-order-mega-clefable-ex-119-088",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/684385_200w.jpg",
+      "number": "119/088",
+      "categoryId": 3,
+      "prices": {
+        "Holofoil": {
+          "low": 28,
+          "market": 35.3
+        }
+      },
+      "groupId": 24587,
+      "rarity": "Special Illustration Rare",
+      "priceDate": "2026-12-23",
+      "name": "Mega Clefable ex - 119/088",
+      "productId": 684385
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/684400/pokemon-me03-perfect-order-snivy",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/684400_200w.jpg",
+      "number": "004/088",
+      "categoryId": 3,
+      "rarity": "Common",
+      "groupId": 24587,
+      "prices": {
+        "Normal": {
+          "low": 0.01,
+          "market": 0.11
+        },
+        "Reverse Holofoil": {
+          "low": 0.01,
+          "market": 0.14
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Snivy",
+      "productId": 684400
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/684402/pokemon-me03-perfect-order-serperior",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/684402_200w.jpg",
+      "number": "006/088",
+      "categoryId": 3,
+      "groupId": 24587,
+      "rarity": "Rare",
+      "prices": {
+        "Holofoil": {
+          "low": 0.01,
+          "market": 0.19
+        },
+        "Reverse Holofoil": {
+          "low": 0.01,
+          "market": 0.19
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Serperior",
+      "productId": 684402
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/684406/pokemon-me03-perfect-order-talonflame-091-088",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/684406_200w.jpg",
+      "number": "091/088",
+      "categoryId": 3,
+      "rarity": "Illustration Rare",
+      "prices": {
+        "Holofoil": {
+          "low": 0.7,
+          "market": 1.47
+        }
+      },
+      "groupId": 24587,
+      "priceDate": "2026-12-23",
+      "name": "Talonflame - 091/088",
+      "productId": 684406
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/684409/pokemon-me03-perfect-order-shinx",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/684409_200w.jpg",
+      "number": "026/088",
+      "categoryId": 3,
+      "prices": {
+        "Normal": {
+          "low": 0.01,
+          "market": 0.16
+        },
+        "Reverse Holofoil": {
+          "low": 0.01,
+          "market": 0.22
+        }
+      },
+      "rarity": "Common",
+      "groupId": 24587,
+      "priceDate": "2026-12-23",
+      "name": "Shinx",
+      "productId": 684409
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/684421/pokemon-me03-perfect-order-aromatisse",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/684421_200w.jpg",
+      "number": "036/088",
+      "categoryId": 3,
+      "rarity": "Uncommon",
+      "prices": {
+        "Normal": {
+          "low": 0.01,
+          "market": 0.15
+        },
+        "Reverse Holofoil": {
+          "low": 0.01,
+          "market": 0.27
+        }
+      },
+      "groupId": 24587,
+      "priceDate": "2026-12-23",
+      "name": "Aromatisse",
+      "productId": 684421
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/693465/pokemon-me04-chaos-rising-cinccino-ex-119-086",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/693465_200w.jpg",
+      "number": "119/086",
+      "categoryId": 3,
+      "prices": {
+        "Holofoil": {
+          "low": 30,
+          "market": 32.83
+        }
+      },
+      "groupId": 24655,
+      "rarity": "Special Illustration Rare",
+      "priceDate": "2026-12-23",
+      "name": "Cinccino ex - 119/086",
+      "productId": 693465
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/693490/pokemon-me04-chaos-rising-frogadier-021-086",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/693490_200w.jpg",
+      "number": "021/086",
+      "categoryId": 3,
+      "groupId": 24655,
+      "prices": {
+        "Normal": {
+          "low": 0.01,
+          "market": 0.17
+        },
+        "Reverse Holofoil": {
+          "low": 0.03,
+          "market": 0.25
+        }
+      },
+      "rarity": "Common",
+      "priceDate": "2026-12-23",
+      "name": "Frogadier - 021/086",
+      "productId": 693490
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/693510/pokemon-me04-chaos-rising-mega-dragalge-ex-118-086",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/693510_200w.jpg",
+      "number": "118/086",
+      "categoryId": 3,
+      "prices": {
+        "Holofoil": {
+          "low": 16.98,
+          "market": 20.96
+        }
+      },
+      "rarity": "Special Illustration Rare",
+      "groupId": 24655,
+      "priceDate": "2026-12-23",
+      "name": "Mega Dragalge ex - 118/086",
+      "productId": 693510
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/693517/pokemon-me04-chaos-rising-mega-greninja-ex-116-086",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/693517_200w.jpg",
+      "number": "116/086",
+      "categoryId": 3,
+      "prices": {
+        "Holofoil": {
+          "low": 111.13,
+          "market": 115.1
+        }
+      },
+      "groupId": 24655,
+      "rarity": "Special Illustration Rare",
+      "priceDate": "2026-12-23",
+      "name": "Mega Greninja ex - 116/086",
+      "productId": 693517
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/693518/pokemon-me04-chaos-rising-mega-greninja-ex-122-086",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/693518_200w.jpg",
+      "number": "122/086",
+      "categoryId": 3,
+      "groupId": 24655,
+      "rarity": "Mega Hyper Rare",
+      "prices": {
+        "Holofoil": {
+          "low": 99.27,
+          "market": 104.16
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Mega Greninja ex - 122/086",
+      "productId": 693518
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/693520/pokemon-me04-chaos-rising-mega-pyroar-ex-099-086",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/693520_200w.jpg",
+      "number": "099/086",
+      "categoryId": 3,
+      "rarity": "Ultra Rare",
+      "groupId": 24655,
+      "prices": {
+        "Holofoil": {
+          "low": 0.74,
+          "market": 1.3
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Mega Pyroar ex - 099/086",
+      "productId": 693520
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/693532/pokemon-me04-chaos-rising-philippe-079-086",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/693532_200w.jpg",
+      "number": "079/086",
+      "categoryId": 3,
+      "groupId": 24655,
+      "rarity": "Uncommon",
+      "prices": {
+        "Normal": {
+          "low": 0.01,
+          "market": 0.1
+        },
+        "Reverse Holofoil": {
+          "low": 0.01,
+          "market": 0.21
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Philippe - 079/086",
+      "productId": 693532
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/693556/pokemon-me04-chaos-rising-trevenant",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/693556_200w.jpg",
+      "number": "039/086",
+      "categoryId": 3,
+      "groupId": 24655,
+      "prices": {
+        "Holofoil": {
+          "low": 0.01,
+          "market": 0.11
+        },
+        "Reverse Holofoil": {
+          "low": 0.01,
+          "market": 0.14
+        }
+      },
+      "rarity": "Rare",
+      "priceDate": "2026-12-23",
+      "name": "Trevenant",
+      "productId": 693556
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/693558/pokemon-me04-chaos-rising-vulpix",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/693558_200w.jpg",
+      "number": "008/086",
+      "categoryId": 3,
+      "rarity": "Common",
+      "groupId": 24655,
+      "prices": {
+        "Normal": {
+          "low": 0.01,
+          "market": 0.14
+        },
+        "Reverse Holofoil": {
+          "low": 0.01,
+          "market": 0.19
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Vulpix",
+      "productId": 693558
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/704758/pokemon-me05-pitch-black-tropius",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704758_200w.jpg",
+      "number": "001/084",
+      "categoryId": 3,
+      "rarity": "Common",
+      "prices": {
+        "Normal": {
+          "low": 0.01,
+          "market": 0.07
+        },
+        "Reverse Holofoil": {
+          "low": 0.01,
+          "market": 0.21
+        }
+      },
+      "groupId": 24688,
+      "priceDate": "2026-12-23",
+      "name": "Tropius",
+      "productId": 704758
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/704759/pokemon-me05-pitch-black-grubbin",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704759_200w.jpg",
+      "number": "002/084",
+      "categoryId": 3,
+      "rarity": "Common",
+      "groupId": 24688,
+      "prices": {
+        "Normal": {
+          "low": 0.01,
+          "market": 0.09
+        },
+        "Reverse Holofoil": {
+          "low": 0.01,
+          "market": 0.17
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Grubbin",
+      "productId": 704759
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/704819/pokemon-me05-pitch-black-bastiodon-062-084",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704819_200w.jpg",
+      "number": "062/084",
+      "categoryId": 3,
+      "rarity": "Rare",
+      "prices": {
+        "Holofoil": {
+          "low": 0.01,
+          "market": 0.17
+        },
+        "Reverse Holofoil": {
+          "low": 0.05,
+          "market": 0.29
+        }
+      },
+      "groupId": 24688,
+      "priceDate": "2026-12-23",
+      "name": "Bastiodon - 062/084",
+      "productId": 704819
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/704831/pokemon-me05-pitch-black-backtrack-badge",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704831_200w.jpg",
+      "number": "074/084",
+      "categoryId": 3,
+      "rarity": "Uncommon",
+      "prices": {
+        "Normal": {
+          "low": 0.01,
+          "market": 0.1
+        },
+        "Reverse Holofoil": {
+          "low": 0.01,
+          "market": 0.25
+        }
+      },
+      "groupId": 24688,
+      "priceDate": "2026-12-23",
+      "name": "Backtrack Badge",
+      "productId": 704831
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/704865/pokemon-me05-pitch-black-gladions-final-battle-108-084",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704865_200w.jpg",
+      "number": "108/084",
+      "categoryId": 3,
+      "prices": {
+        "Holofoil": {
+          "low": 0.87,
+          "market": 1.36
+        }
+      },
+      "rarity": "Ultra Rare",
+      "groupId": 24688,
+      "priceDate": "2026-12-23",
+      "name": "Gladion's Final Battle - 108/084",
+      "productId": 704865
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/704871/pokemon-me05-pitch-black-mega-zeraora-ex-114-084",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704871_200w.jpg",
+      "number": "114/084",
+      "categoryId": 3,
+      "prices": {
+        "Holofoil": {
+          "low": 29.99,
+          "market": 33.18
+        }
+      },
+      "groupId": 24688,
+      "rarity": "Special Illustration Rare",
+      "priceDate": "2026-12-23",
+      "name": "Mega Zeraora ex - 114/084",
+      "productId": 704871
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/704873/pokemon-me05-pitch-black-mega-darkrai-ex-116-084",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704873_200w.jpg",
+      "number": "116/084",
+      "categoryId": 3,
+      "rarity": "Special Illustration Rare",
+      "prices": {
+        "Holofoil": {
+          "low": 131.17,
+          "market": 135.31
+        }
+      },
+      "groupId": 24688,
+      "priceDate": "2026-12-23",
+      "name": "Mega Darkrai ex - 116/084",
+      "productId": 704873
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/704874/pokemon-me05-pitch-black-morpeko-ex-117-084",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704874_200w.jpg",
+      "number": "117/084",
+      "categoryId": 3,
+      "rarity": "Special Illustration Rare",
+      "prices": {
+        "Holofoil": {
+          "low": 53.95,
+          "market": 60.07
+        }
+      },
+      "groupId": 24688,
+      "priceDate": "2026-12-23",
+      "name": "Morpeko ex - 117/084",
+      "productId": 704874
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/704877/pokemon-me05-pitch-black-mega-darkrai-ex-120-084",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704877_200w.jpg",
+      "number": "120/084",
+      "categoryId": 3,
+      "prices": {
+        "Holofoil": {
+          "low": 105,
+          "market": 117.96
+        }
+      },
+      "groupId": 24688,
+      "rarity": "Mega Hyper Rare",
+      "priceDate": "2026-12-23",
+      "name": "Mega Darkrai ex - 120/084",
+      "productId": 704877
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/712940/pokemon-me-30th-celebration-pikachu-033-128",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/712940_200w.jpg",
+      "number": "033/128",
+      "categoryId": 3,
+      "groupId": 24722,
+      "prices": {
+        "Holofoil": {
+          "low": 0.09,
+          "market": 0.39
+        }
+      },
+      "rarity": "Pikachu Rare",
+      "priceDate": "2026-12-23",
+      "name": "Pikachu - 033/128",
+      "productId": 712940
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/716218/pokemon-me-30th-celebration-alolan-exeggutor-129-128",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716218_200w.jpg",
+      "number": "129/128",
+      "categoryId": 3,
+      "prices": {
+        "Holofoil": {
+          "low": 0.4,
+          "market": 0.85
+        }
+      },
+      "groupId": 24722,
+      "rarity": "Illustration Rare",
+      "priceDate": "2026-12-23",
+      "name": "Alolan Exeggutor - 129/128",
+      "productId": 716218
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/716484/pokemon-me-30th-celebration-nidorina",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716484_200w.jpg",
+      "number": "088/128",
+      "categoryId": 3,
+      "rarity": "Common",
+      "prices": {
+        "Holofoil": {
+          "low": 0.01,
+          "market": 0.12
+        }
+      },
+      "groupId": 24722,
+      "priceDate": "2026-12-23",
+      "name": "Nidorina",
+      "productId": 716484
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/716503/pokemon-me-30th-celebration-jangmo-o",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716503_200w.jpg",
+      "number": "110/128",
+      "categoryId": 3,
+      "prices": {
+        "Holofoil": {
+          "low": 0.01,
+          "market": 0.18
+        }
+      },
+      "groupId": 24722,
+      "rarity": "Common",
+      "priceDate": "2026-12-23",
+      "name": "Jangmo-o",
+      "productId": 716503
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/716512/pokemon-me-30th-celebration-hisuian-zoroark",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/716512_200w.jpg",
+      "number": "123/128",
+      "categoryId": 3,
+      "prices": {
+        "Holofoil": {
+          "low": 0.01,
+          "market": 0.21
+        }
+      },
+      "rarity": "Common",
+      "groupId": 24722,
+      "priceDate": "2026-12-23",
+      "name": "Hisuian Zoroark",
+      "productId": 716512
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/717605/pokemon-me-30th-celebration-mew-ex-152-128",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/717605_200w.jpg",
+      "number": "152/128",
+      "categoryId": 3,
+      "rarity": "Special Illustration Rare",
+      "groupId": 24722,
+      "prices": {
+        "Holofoil": {
+          "low": 54.99,
+          "market": 54.69
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Mew ex - 152/128",
+      "productId": 717605
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/717607/pokemon-me-30th-celebration-mew-r-rgb",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/717607_200w.jpg",
+      "number": "R/RGB",
+      "categoryId": 3,
+      "groupId": 24722,
+      "rarity": "RGB Rare",
+      "prices": {
+        "Holofoil": {
+          "low": 2999.99,
+          "market": 3799.84
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Mew - R/RGB",
+      "productId": 717607
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/717608/pokemon-me-30th-celebration-mew-g-rgb",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/717608_200w.jpg",
+      "number": "G/RGB",
+      "categoryId": 3,
+      "groupId": 24722,
+      "rarity": "RGB Rare",
+      "prices": {
+        "Holofoil": {
+          "low": 2379,
+          "market": 3028.71
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Mew - G/RGB",
+      "productId": 717608
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/717609/pokemon-me-30th-celebration-mew-b-rgb",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/717609_200w.jpg",
+      "number": "B/RGB",
+      "categoryId": 3,
+      "prices": {
+        "Holofoil": {
+          "low": 2698,
+          "market": 3913.44
+        }
+      },
+      "groupId": 24722,
+      "rarity": "RGB Rare",
+      "priceDate": "2026-12-23",
+      "name": "Mew - B/RGB",
+      "productId": 717609
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/726517/pokemon-me06-delta-reign-arcanine",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/726517_200w.jpg",
+      "number": "019/103",
+      "categoryId": 3,
+      "prices": {
+        "Holofoil": {
+          "low": 0.01,
+          "market": 0.2
+        },
+        "Reverse Holofoil": {
+          "low": 0.02,
+          "market": 0.24
+        }
+      },
+      "groupId": 24831,
+      "rarity": "Rare",
+      "priceDate": "2026-12-23",
+      "name": "Arcanine",
+      "productId": 726517
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/726548/pokemon-me06-delta-reign-emcees-hype",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/726548_200w.jpg",
+      "number": "092/103",
+      "categoryId": 3,
+      "groupId": 24831,
+      "prices": {
+        "Normal": {
+          "low": 0.01,
+          "market": 0.06
+        },
+        "Reverse Holofoil": {
+          "low": 0.02,
+          "market": 0.29
+        }
+      },
+      "rarity": "Common",
+      "priceDate": "2026-12-23",
+      "name": "Emcee's Hype",
+      "productId": 726548
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/726571/pokemon-me06-delta-reign-emcees-hype-128-103",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/726571_200w.jpg",
+      "number": "128/103",
+      "categoryId": 3,
+      "rarity": "Ultra Rare",
+      "groupId": 24831,
+      "prices": {
+        "Holofoil": {
+          "low": 0.95,
+          "market": 1.67
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Emcee's Hype - 128/103",
+      "productId": 726571
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/726574/pokemon-me06-delta-reign-raikou-ex",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/726574_200w.jpg",
+      "number": "136/103",
+      "categoryId": 3,
+      "groupId": 24831,
+      "rarity": "Special Illustration Rare",
+      "prices": {
+        "Holofoil": {
+          "low": 86,
+          "market": 91.79
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Raikou ex",
+      "productId": 726574
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/728026/pokemon-me06-delta-reign-sandshrew",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/728026_200w.jpg",
+      "number": "049/103",
+      "categoryId": 3,
+      "groupId": 24831,
+      "prices": {
+        "Normal": {
+          "low": 0.01,
+          "market": 0.1
+        },
+        "Reverse Holofoil": {
+          "low": 0.01,
+          "market": 0.21
+        }
+      },
+      "rarity": "Common",
+      "priceDate": "2026-12-23",
+      "name": "Sandshrew",
+      "productId": 728026
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/728031/pokemon-me06-delta-reign-nidorina",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/728031_200w.jpg",
+      "number": "056/103",
+      "categoryId": 3,
+      "rarity": "Common",
+      "groupId": 24831,
+      "prices": {
+        "Normal": {
+          "low": 0.01,
+          "market": 0.14
+        },
+        "Reverse Holofoil": {
+          "low": 0.02,
+          "market": 0.13
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Nidorina",
+      "productId": 728031
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/728060/pokemon-me06-delta-reign-mega-golurk-ex-137-103",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/728060_200w.jpg",
+      "number": "137/103",
+      "categoryId": 3,
+      "groupId": 24831,
+      "prices": {
+        "Holofoil": {
+          "low": 27,
+          "market": 27.9
+        }
+      },
+      "rarity": "Special Illustration Rare",
+      "priceDate": "2026-12-23",
+      "name": "Mega Golurk ex - 137/103",
+      "productId": 728060
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/728061/pokemon-me06-delta-reign-mega-rayquaza-ex-138-103",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/728061_200w.jpg",
+      "number": "138/103",
+      "categoryId": 3,
+      "rarity": "Special Illustration Rare",
+      "prices": {
+        "Holofoil": {
+          "low": 230,
+          "market": 243.99
+        }
+      },
+      "groupId": 24831,
+      "priceDate": "2026-12-23",
+      "name": "Mega Rayquaza ex - 138/103",
+      "productId": 728061
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/728062/pokemon-me06-delta-reign-mega-rayquaza-ex-141-103",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/728062_200w.jpg",
+      "number": "141/103",
+      "categoryId": 3,
+      "groupId": 24831,
+      "prices": {
+        "Holofoil": {
+          "low": 150.25,
+          "market": 165.28
+        }
+      },
+      "rarity": "Mega Hyper Rare",
+      "priceDate": "2026-12-23",
+      "name": "Mega Rayquaza ex - 141/103",
+      "productId": 728062
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/652855/riftbound-league-of-legends-trading-card-game-origins-zhonyas-hourglass",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/652855_200w.jpg",
+      "number": "077/298",
+      "categoryId": 89,
+      "groupId": 24344,
+      "rarity": "Rare",
+      "prices": {
+        "Foil": {
+          "low": 0.15,
+          "market": 0.62
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Zhonya's Hourglass",
+      "productId": 652855
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/652909/riftbound-league-of-legends-trading-card-game-origins-body-rune",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/652909_200w.jpg",
+      "number": "126/298",
+      "categoryId": 89,
+      "groupId": 24344,
+      "rarity": "Common",
+      "prices": {
+        "Foil": {
+          "low": 0.4
+        },
+        "Normal": {
+          "low": 0.04,
+          "market": 0.11
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Body Rune",
+      "productId": 652909
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/652927/riftbound-league-of-legends-trading-card-game-origins-pirates-haven",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/652927_200w.jpg",
+      "number": "143/298",
+      "categoryId": 89,
+      "prices": {
+        "Foil": {
+          "low": 0.18,
+          "market": 0.27
+        },
+        "Normal": {
+          "low": 0.01,
+          "market": 0.15
+        }
+      },
+      "groupId": 24344,
+      "rarity": "Uncommon",
+      "priceDate": "2026-12-23",
+      "name": "Pirate's Haven",
+      "productId": 652927
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/653005/riftbound-league-of-legends-trading-card-game-origins-forge-of-the-future",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/653005_200w.jpg",
+      "number": "212/298",
+      "categoryId": 89,
+      "groupId": 24344,
+      "rarity": "Common",
+      "prices": {
+        "Foil": {
+          "low": 0.05,
+          "market": 0.2
+        },
+        "Normal": {
+          "low": 0.01,
+          "market": 0.1
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Forge of the Future",
+      "productId": 653005
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/653024/riftbound-league-of-legends-trading-card-game-origins-albus-ferros",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/653024_200w.jpg",
+      "number": "230/298",
+      "categoryId": 89,
+      "prices": {
+        "Foil": {
+          "low": 0.01,
+          "market": 0.08
+        }
+      },
+      "rarity": "Rare",
+      "groupId": 24344,
+      "priceDate": "2026-12-23",
+      "name": "Albus Ferros",
+      "productId": 653024
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/653094/riftbound-league-of-legends-trading-card-game-origins-kaisa-daughter-of-the-void-signature",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/653094_200w.jpg",
+      "number": "299*/298",
+      "categoryId": 89,
+      "groupId": 24344,
+      "prices": {
+        "Foil": {
+          "low": 2300,
+          "market": 3828.58
+        }
+      },
+      "rarity": "Showcase",
+      "priceDate": "2026-12-23",
+      "name": "Kai'Sa, Daughter of the Void (Signature)",
+      "productId": 653094
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/653098/riftbound-league-of-legends-trading-card-game-origins-jinx-loose-cannon-signature",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/653098_200w.jpg",
+      "number": "301*/298",
+      "categoryId": 89,
+      "groupId": 24344,
+      "rarity": "Showcase",
+      "prices": {
+        "Foil": {
+          "low": 1700,
+          "market": 1779.09
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Jinx, Loose Cannon (Signature)",
+      "productId": 653098
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/653102/riftbound-league-of-legends-trading-card-game-origins-ahri-nine-tailed-fox-signature",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/653102_200w.jpg",
+      "number": "303*/298",
+      "categoryId": 89,
+      "rarity": "Showcase",
+      "groupId": 24344,
+      "prices": {
+        "Foil": {
+          "low": 3265.67,
+          "market": 4330.77
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Ahri, Nine-Tailed Fox (Signature)",
+      "productId": 653102
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/653114/riftbound-league-of-legends-trading-card-game-origins-miss-fortune-bounty-hunter-signature",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/653114_200w.jpg",
+      "number": "309*/298",
+      "categoryId": 89,
+      "groupId": 24344,
+      "prices": {
+        "Foil": {
+          "low": 700,
+          "market": 1568.51
+        }
+      },
+      "rarity": "Showcase",
+      "priceDate": "2026-12-23",
+      "name": "Miss Fortune, Bounty Hunter (Signature)",
+      "productId": 653114
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/653117/riftbound-league-of-legends-trading-card-game-origins-buff",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/653117_200w.jpg",
+      "categoryId": 89,
+      "prices": {
+        "Foil": {
+          "low": 0.4
+        },
+        "Normal": {
+          "low": 0.09,
+          "market": 0.18
+        }
+      },
+      "rarity": "Common",
+      "groupId": 24344,
+      "priceDate": "2026-12-23",
+      "name": "Buff",
+      "productId": 653117
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/662901/riftbound-league-of-legends-trading-card-game-origins-order-rune-b",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/662901_200w.jpg",
+      "number": "214b/298",
+      "categoryId": 89,
+      "prices": {
+        "Foil": {
+          "low": 1.9,
+          "market": 2.38
+        }
+      },
+      "rarity": "Promo",
+      "groupId": 24344,
+      "priceDate": "2026-12-23",
+      "name": "Order Rune (B)",
+      "productId": 662901
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/664913/riftbound-league-of-legends-trading-card-game-spiritforged-ahri-inquisitive-signature",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/664913_200w.jpg",
+      "number": "227*/221",
+      "categoryId": 89,
+      "prices": {
+        "Foil": {
+          "low": 4598,
+          "market": 5499.88
+        }
+      },
+      "groupId": 24519,
+      "rarity": "Showcase",
+      "priceDate": "2026-12-23",
+      "name": "Ahri, Inquisitive (Signature)",
+      "productId": 664913
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/664930/riftbound-league-of-legends-trading-card-game-spiritforged-irelia-fervent-signature",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/664930_200w.jpg",
+      "number": "225*/221",
+      "categoryId": 89,
+      "prices": {
+        "Foil": {
+          "low": 989.99,
+          "market": 1776.8
+        }
+      },
+      "groupId": 24519,
+      "rarity": "Showcase",
+      "priceDate": "2026-12-23",
+      "name": "Irelia, Fervent (Signature)",
+      "productId": 664930
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/664938/riftbound-league-of-legends-trading-card-game-spiritforged-vayne-hunter-signature",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/664938_200w.jpg",
+      "number": "223*/221",
+      "categoryId": 89,
+      "groupId": 24519,
+      "rarity": "Showcase",
+      "prices": {
+        "Foil": {
+          "low": 1149.54,
+          "market": 1326.13
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Vayne, Hunter (Signature)",
+      "productId": 664938
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/665032/riftbound-league-of-legends-trading-card-game-spiritforged-reksai-swarm-queen-alternate-art",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/665032_200w.jpg",
+      "number": "170a/221",
+      "categoryId": 89,
+      "rarity": "Showcase",
+      "prices": {
+        "Foil": {
+          "low": 0.39,
+          "market": 0.59
+        }
+      },
+      "groupId": 24519,
+      "priceDate": "2026-12-23",
+      "name": "Rek'Sai, Swarm Queen (Alternate Art)",
+      "productId": 665032
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/666473/riftbound-league-of-legends-trading-card-game-spiritforged-azir-sovereign",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/666473_200w.jpg",
+      "number": "177/221",
+      "categoryId": 89,
+      "rarity": "Epic",
+      "groupId": 24519,
+      "prices": {
+        "Foil": {
+          "low": 3,
+          "market": 3.84
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Azir, Sovereign",
+      "productId": 666473
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/666783/riftbound-league-of-legends-trading-card-game-spiritforged-soraka-wanderer-signature",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/666783_200w.jpg",
+      "number": "239*/221",
+      "categoryId": 89,
+      "groupId": 24519,
+      "rarity": "Showcase",
+      "prices": {
+        "Foil": {
+          "low": 579.95,
+          "market": 905.8
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Soraka, Wanderer (Signature)",
+      "productId": 666783
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/666833/riftbound-league-of-legends-trading-card-game-spiritforged-temptation",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/666833_200w.jpg",
+      "number": "129/221",
+      "categoryId": 89,
+      "rarity": "Common",
+      "groupId": 24519,
+      "prices": {
+        "Foil": {
+          "low": 0.01,
+          "market": 0.18
+        },
+        "Normal": {
+          "low": 0.01,
+          "market": 0.07
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Temptation",
+      "productId": 666833
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/666838/riftbound-league-of-legends-trading-card-game-spiritforged-factory-recall",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/666838_200w.jpg",
+      "number": "135/221",
+      "categoryId": 89,
+      "prices": {
+        "Foil": {
+          "low": 0.04,
+          "market": 0.25
+        },
+        "Normal": {
+          "low": 0.01,
+          "market": 0.1
+        }
+      },
+      "groupId": 24519,
+      "rarity": "Uncommon",
+      "priceDate": "2026-12-23",
+      "name": "Factory Recall",
+      "productId": 666838
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/678183/riftbound-league-of-legends-trading-card-game-spiritforged-fury-rune",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/678183_200w.jpg",
+      "number": "R01",
+      "categoryId": 89,
+      "groupId": 24519,
+      "rarity": "Common",
+      "prices": {
+        "Normal": {
+          "low": 0.02,
+          "market": 0.08
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Fury Rune",
+      "productId": 678183
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/684506/riftbound-league-of-legends-trading-card-game-unleashed-diana-scorn-of-the-moon-signature",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/684506_200w.jpg",
+      "number": "234*/219",
+      "categoryId": 89,
+      "prices": {
+        "Foil": {
+          "low": 1180,
+          "market": 1715.78
+        }
+      },
+      "groupId": 24560,
+      "rarity": "Showcase",
+      "priceDate": "2026-12-23",
+      "name": "Diana, Scorn of the Moon (Signature)",
+      "productId": 684506
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/684531/riftbound-league-of-legends-trading-card-game-unleashed-fresh-beans",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/684531_200w.jpg",
+      "number": "011/219",
+      "categoryId": 89,
+      "prices": {
+        "Foil": {
+          "low": 0.05,
+          "market": 0.22
+        },
+        "Normal": {
+          "low": 0.01,
+          "market": 0.09
+        }
+      },
+      "rarity": "Uncommon",
+      "groupId": 24560,
+      "priceDate": "2026-12-23",
+      "name": "Fresh Beans",
+      "productId": 684531
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/684590/riftbound-league-of-legends-trading-card-game-unleashed-icevale-archer",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/684590_200w.jpg",
+      "number": "065/219",
+      "categoryId": 89,
+      "rarity": "Common",
+      "groupId": 24560,
+      "prices": {
+        "Foil": {
+          "low": 0.01,
+          "market": 0.16
+        },
+        "Normal": {
+          "low": 0.01,
+          "market": 0.07
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Icevale Archer",
+      "productId": 684590
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/685491/riftbound-league-of-legends-trading-card-game-unleashed-khazix-mutating-horror-alternate-art",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/685491_200w.jpg",
+      "number": "143a/219",
+      "categoryId": 89,
+      "prices": {
+        "Foil": {
+          "low": 3.99,
+          "market": 5.15
+        }
+      },
+      "groupId": 24560,
+      "rarity": "Showcase",
+      "priceDate": "2026-12-23",
+      "name": "Kha'Zix, Mutating Horror (Alternate Art)",
+      "productId": 685491
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/685607/riftbound-league-of-legends-trading-card-game-unleashed-vex-gloomist-signature",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/685607_200w.jpg",
+      "number": "232*/219",
+      "categoryId": 89,
+      "prices": {
+        "Foil": {
+          "low": 399.99,
+          "market": 660.86
+        }
+      },
+      "groupId": 24560,
+      "rarity": "Showcase",
+      "priceDate": "2026-12-23",
+      "name": "Vex, Gloomist (Signature)",
+      "productId": 685607
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/685609/riftbound-league-of-legends-trading-card-game-unleashed-leblanc-deceiver-signature",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/685609_200w.jpg",
+      "number": "235*/219",
+      "categoryId": 89,
+      "rarity": "Showcase",
+      "groupId": 24560,
+      "prices": {
+        "Foil": {
+          "low": 600,
+          "market": 980.85
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "LeBlanc, Deceiver (Signature)",
+      "productId": 685609
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/685925/riftbound-league-of-legends-trading-card-game-unleashed-baron-nashor-ultimate",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/685925_200w.jpg",
+      "number": "238/219",
+      "categoryId": 89,
+      "rarity": "Showcase",
+      "prices": {
+        "Foil": {
+          "low": 1689.99,
+          "market": 1966.83
+        }
+      },
+      "groupId": 24560,
+      "priceDate": "2026-12-23",
+      "name": "Baron Nashor (Ultimate)",
+      "productId": 685925
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/686329/riftbound-league-of-legends-trading-card-game-unleashed-angler-beast",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/686329_200w.jpg",
+      "number": "132/219",
+      "categoryId": 89,
+      "prices": {
+        "Foil": {
+          "low": 0.15,
+          "market": 0.55
+        },
+        "Normal": {
+          "low": 0.05,
+          "market": 0.17
+        }
+      },
+      "rarity": "Uncommon",
+      "groupId": 24560,
+      "priceDate": "2026-12-23",
+      "name": "Angler Beast",
+      "productId": 686329
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/695877/riftbound-league-of-legends-trading-card-game-unleashed-sprite-gold",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/695877_200w.jpg",
+      "number": "T07 // T05",
+      "categoryId": 89,
+      "prices": {
+        "Normal": {
+          "low": 0.05,
+          "market": 0.12
+        }
+      },
+      "groupId": 24560,
+      "priceDate": "2026-12-23",
+      "name": "Sprite // Gold",
+      "productId": 695877
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/695878/riftbound-league-of-legends-trading-card-game-unleashed-reflection-gold",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/695878_200w.jpg",
+      "number": "T06 // T05",
+      "categoryId": 89,
+      "groupId": 24560,
+      "prices": {
+        "Normal": {
+          "low": 0.04,
+          "market": 0.16
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Reflection // Gold",
+      "productId": 695878
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/695879/riftbound-league-of-legends-trading-card-game-unleashed-baron-pit-gold",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/695879_200w.jpg",
+      "number": "T01 // T05",
+      "categoryId": 89,
+      "prices": {
+        "Normal": {
+          "low": 0.03,
+          "market": 0.15
+        }
+      },
+      "groupId": 24560,
+      "priceDate": "2026-12-23",
+      "name": "Baron Pit // Gold",
+      "productId": 695879
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/696620/riftbound-league-of-legends-trading-card-game-unleashed-xp-tracker-gold",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/696620_200w.jpg",
+      "number": "T08 // T05",
+      "categoryId": 89,
+      "prices": {
+        "Normal": {
+          "low": 0.02,
+          "market": 0.08
+        }
+      },
+      "groupId": 24560,
+      "priceDate": "2026-12-23",
+      "name": "XP Tracker // Gold",
+      "productId": 696620
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/706006/riftbound-league-of-legends-trading-card-game-vendetta-body-rune",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/706006_200w.jpg",
+      "number": "R04",
+      "categoryId": 89,
+      "prices": {
+        "Foil": {
+          "low": 10
+        },
+        "Normal": {
+          "low": 0.01,
+          "market": 0.05
+        }
+      },
+      "groupId": 24698,
+      "rarity": "Common",
+      "priceDate": "2026-12-23",
+      "name": "Body Rune",
+      "productId": 706006
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/706101/riftbound-league-of-legends-trading-card-game-vendetta-shadows-of-the-past",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/706101_200w.jpg",
+      "number": "103/166",
+      "categoryId": 89,
+      "rarity": "Uncommon",
+      "groupId": 24698,
+      "prices": {
+        "Foil": {
+          "low": 0.05,
+          "market": 0.24
+        },
+        "Normal": {
+          "low": 0.01,
+          "market": 0.06
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Shadows of the Past",
+      "productId": 706101
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/707619/riftbound-league-of-legends-trading-card-game-vendetta-consuming-curse",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/707619_200w.jpg",
+      "number": "010/166",
+      "categoryId": 89,
+      "prices": {
+        "Foil": {
+          "low": 0.02,
+          "market": 0.16
+        },
+        "Normal": {
+          "low": 0.01,
+          "market": 0.07
+        }
+      },
+      "rarity": "Uncommon",
+      "groupId": 24698,
+      "priceDate": "2026-12-23",
+      "name": "Consuming Curse",
+      "productId": 707619
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/707625/riftbound-league-of-legends-trading-card-game-vendetta-decree-of-unity",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/707625_200w.jpg",
+      "number": "131/166",
+      "categoryId": 89,
+      "prices": {
+        "Foil": {
+          "low": 0.35,
+          "market": 0.46
+        }
+      },
+      "rarity": "Rare",
+      "groupId": 24698,
+      "priceDate": "2026-12-23",
+      "name": "Decree of Unity",
+      "productId": 707625
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/709103/riftbound-league-of-legends-trading-card-game-vendetta-jayce-defender-of-tomorrow-signature",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/709103_200w.jpg",
+      "number": "194*/166",
+      "categoryId": 89,
+      "groupId": 24698,
+      "prices": {
+        "Foil": {
+          "low": 599.99,
+          "market": 1102.53
+        }
+      },
+      "rarity": "Showcase",
+      "priceDate": "2026-12-23",
+      "name": "Jayce, Defender of Tomorrow (Signature)",
+      "productId": 709103
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/709666/riftbound-league-of-legends-trading-card-game-vendetta-zed-master-of-shadows-signature",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/709666_200w.jpg",
+      "number": "191*/166",
+      "categoryId": 89,
+      "rarity": "Showcase",
+      "prices": {
+        "Foil": {
+          "low": 447.29,
+          "market": 1106.74
+        }
+      },
+      "groupId": 24698,
+      "priceDate": "2026-12-23",
+      "name": "Zed, Master of Shadows (Signature)",
+      "productId": 709666
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/709668/riftbound-league-of-legends-trading-card-game-vendetta-akali-rogue-assassin-signature",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/709668_200w.jpg",
+      "number": "189*/166",
+      "categoryId": 89,
+      "rarity": "Showcase",
+      "prices": {
+        "Foil": {
+          "low": 1194.7,
+          "market": 3017.71
+        }
+      },
+      "groupId": 24698,
+      "priceDate": "2026-12-23",
+      "name": "Akali, Rogue Assassin (Signature)",
+      "productId": 709668
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/709669/riftbound-league-of-legends-trading-card-game-vendetta-mel-souls-reflection-signature",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/709669_200w.jpg",
+      "number": "195*/166",
+      "categoryId": 89,
+      "rarity": "Showcase",
+      "groupId": 24698,
+      "prices": {
+        "Foil": {
+          "low": 374.01,
+          "market": 893.29
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Mel, Soul's Reflection (Signature)",
+      "productId": 709669
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/709746/riftbound-league-of-legends-trading-card-game-vendetta-calm-rune-r02b",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/709746_200w.jpg",
+      "number": "R02b",
+      "categoryId": 89,
+      "prices": {
+        "Foil": {
+          "low": 6,
+          "market": 6.9
+        }
+      },
+      "groupId": 24698,
+      "rarity": "Promo",
+      "priceDate": "2026-12-23",
+      "name": "Calm Rune (R02b)",
+      "productId": 709746
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/723243/riftbound-league-of-legends-trading-card-game-vendetta-recruit-empowered",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/723243_200w.jpg",
+      "number": "T04 // T01",
+      "categoryId": 89,
+      "groupId": 24698,
+      "rarity": "Common",
+      "prices": {
+        "Normal": {
+          "low": 0.01,
+          "market": 0.04
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Recruit // Empowered",
+      "productId": 723243
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/722324/riftbound-league-of-legends-trading-card-game-radiance-orianna-mechanical-marvel",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/722324_200w.jpg",
+      "number": "068/167",
+      "categoryId": 89,
+      "rarity": "Epic",
+      "groupId": 24819,
+      "prices": {
+        "Foil": {
+          "low": 0.25,
+          "market": 0.47
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Orianna, Mechanical Marvel",
+      "productId": 722324
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/722855/riftbound-league-of-legends-trading-card-game-radiance-body-rune",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/722855_200w.jpg",
+      "number": "R04",
+      "categoryId": 89,
+      "rarity": "Common",
+      "prices": {
+        "Foil": {
+          "low": 0.1
+        },
+        "Normal": {
+          "low": 0.01,
+          "market": 0.07
+        }
+      },
+      "groupId": 24819,
+      "priceDate": "2026-12-23",
+      "name": "Body Rune",
+      "productId": 722855
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/722894/riftbound-league-of-legends-trading-card-game-radiance-meticulous-restorationist",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/722894_200w.jpg",
+      "number": "120/167",
+      "categoryId": 89,
+      "groupId": 24819,
+      "rarity": "Common",
+      "prices": {
+        "Foil": {
+          "low": 0.04,
+          "market": 0.15
+        },
+        "Normal": {
+          "low": 0.01,
+          "market": 0.07
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Meticulous Restorationist",
+      "productId": 722894
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/722897/riftbound-league-of-legends-trading-card-game-radiance-order-rune",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/722897_200w.jpg",
+      "number": "R06",
+      "categoryId": 89,
+      "rarity": "Common",
+      "prices": {
+        "Foil": {
+          "low": 0.1
+        },
+        "Normal": {
+          "low": 0.01,
+          "market": 0.07
+        }
+      },
+      "groupId": 24819,
+      "priceDate": "2026-12-23",
+      "name": "Order Rune",
+      "productId": 722897
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/723421/riftbound-league-of-legends-trading-card-game-radiance-incorrigible-construct",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/723421_200w.jpg",
+      "number": "011/167",
+      "categoryId": 89,
+      "groupId": 24819,
+      "prices": {
+        "Foil": {
+          "low": 0.1,
+          "market": 0.23
+        },
+        "Normal": {
+          "low": 0.01,
+          "market": 0.09
+        }
+      },
+      "rarity": "Uncommon",
+      "priceDate": "2026-12-23",
+      "name": "Incorrigible Construct",
+      "productId": 723421
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/724642/riftbound-league-of-legends-trading-card-game-radiance-evelynn-agonys-embrace-signature",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/724642_200w.jpg",
+      "number": "175*/167",
+      "categoryId": 89,
+      "groupId": 24819,
+      "rarity": "Showcase",
+      "prices": {
+        "Foil": {
+          "low": 560,
+          "market": 861.95
+        }
+      },
+      "priceDate": "2026-12-23",
+      "name": "Evelynn, Agony's Embrace (Signature)",
+      "productId": 724642
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/724654/riftbound-league-of-legends-trading-card-game-radiance-riven-the-exile-signature",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/724654_200w.jpg",
+      "number": "173*/167",
+      "categoryId": 89,
+      "prices": {
+        "Foil": {
+          "low": 570.6,
+          "market": 992.39
+        }
+      },
+      "groupId": 24819,
+      "rarity": "Showcase",
+      "priceDate": "2026-12-23",
+      "name": "Riven, The Exile (Signature)",
+      "productId": 724654
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/724655/riftbound-league-of-legends-trading-card-game-radiance-seraphine-starry-eyed-songstress-signature",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/724655_200w.jpg",
+      "number": "174*/167",
+      "categoryId": 89,
+      "prices": {
+        "Foil": {
+          "low": 539.9,
+          "market": 763.66
+        }
+      },
+      "rarity": "Showcase",
+      "groupId": 24819,
+      "priceDate": "2026-12-23",
+      "name": "Seraphine, Starry-Eyed Songstress (Signature)",
+      "productId": 724655
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/724656/riftbound-league-of-legends-trading-card-game-radiance-ziggs-hexplosives-expert-signature",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/724656_200w.jpg",
+      "number": "169*/167",
+      "categoryId": 89,
+      "prices": {
+        "Foil": {
+          "low": 484.99,
+          "market": 605.34
+        }
+      },
+      "rarity": "Showcase",
+      "groupId": 24819,
+      "priceDate": "2026-12-23",
+      "name": "Ziggs, Hexplosives Expert (Signature)",
+      "productId": 724656
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/728142/riftbound-league-of-legends-trading-card-game-radiance-bomb-gold",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/728142_200w.jpg",
+      "number": "T02 // T05",
+      "categoryId": 89,
+      "prices": {
+        "Normal": {
+          "low": 0.01,
+          "market": 0.07
+        }
+      },
+      "groupId": 24819,
+      "rarity": "Common",
+      "priceDate": "2026-12-23",
+      "name": "Bomb // Gold",
+      "productId": 728142
+    },
+    {
+      "productUrl": "https://www.tcgplayer.com/product/732644/riftbound-league-of-legends-trading-card-game-radiance-chaos-rune-r05b",
+      "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/732644_200w.jpg",
+      "number": "R05b",
+      "categoryId": 89,
+      "prices": {
+        "Foil": {
+          "low": 3.38,
+          "market": 3.85
+        }
+      },
+      "groupId": 24819,
+      "rarity": "Showcase",
+      "priceDate": "2026-12-23",
+      "name": "Chaos Rune (R05b)",
+      "productId": 732644
+    }
+  ]
+}
