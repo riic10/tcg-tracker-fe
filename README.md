@@ -39,7 +39,7 @@ This is the frontend of the TCG Price Tracker web app. It displays daily-updated
 - **CSS** – One file per component
 - **fetch API** – Used for calling AWS API Gateway endpoints
 - **Vitest, React Testing Library, MSW** – Tests against a mock API
-- **GitHub Actions** – Runs lint, type check, tests, and build
+- **GitHub Actions** – Runs lint, type check, tests, and build, then deploys `main` to AWS
 
 ---
 
